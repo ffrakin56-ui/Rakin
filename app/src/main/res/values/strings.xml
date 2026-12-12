@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Rakin Tour</string>
+    <string name="nav_tournaments">ম্যাচ</string>
+    <string name="nav_my_matches">আমার ম্যাচ</string>
+    <string name="nav_winners">বিজয়ী</string>
+    <string name="nav_wallet">ওয়ালেট</string>
+    <string name="nav_profile">প্রোফাইল</string>
+    <string name="hero_subtitle">Free Fire Community Tournament</string>
+    <string name="hero_title">RAKIN ESPORTS</string>
+    <string name="hero_tagline">বিকাশ ও নগদে দ্রুত এন্ট্রি • তাৎক্ষণিক রুম আইডি</string>
+    <string name="local_ledger_note">অফলাইন মোড: সকল পেমেন্ট ও টুর্নামেন্ট ডেটা এই ডিভাইসে সংরক্ষিত এবং Admin Panel থেকে যাচাইযোগ্য।</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Rakin Tour",
+  "description": "Free Fire tournament arena with bKash and Nagad entry fee payment verification, wallet, and match room codes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
